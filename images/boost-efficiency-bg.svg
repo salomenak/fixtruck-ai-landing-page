@@ -1,0 +1,16 @@
+<svg width="1144" height="350" viewBox="0 0 1144 350" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1144" height="350" rx="36" fill="#600C26"/>
+<g clip-path="url(#clip0_88_69)">
+<ellipse cx="567.602" cy="634.794" rx="591.049" ry="591.793" transform="rotate(105 567.602 634.794)" fill="#610C27"/>
+<path d="M1138.87 787.865C1054.44 1102.97 730.227 1289.88 414.724 1205.34C99.2203 1120.81 -88.0988 796.828 -3.66643 481.723C80.7661 166.617 404.977 -20.2951 720.481 64.2436C1035.98 148.782 1223.3 472.759 1138.87 787.865Z" stroke="#9E1440" stroke-opacity="0.4" stroke-width="0.743458"/>
+<circle cx="572.99" cy="614.687" r="479.531" transform="rotate(105 572.99 614.687)" fill="#660D29"/>
+<circle cx="572.99" cy="614.687" r="479.159" transform="rotate(105 572.99 614.687)" stroke="#9E1440" stroke-opacity="0.4" stroke-width="0.743458"/>
+<circle cx="578.378" cy="594.579" r="368.012" transform="rotate(105 578.378 594.579)" fill="#690D2A"/>
+<circle cx="578.378" cy="594.579" r="367.64" transform="rotate(105 578.378 594.579)" stroke="#9E1440" stroke-opacity="0.4" stroke-width="0.743458"/>
+</g>
+<defs>
+<clipPath id="clip0_88_69">
+<rect width="1144" height="350" fill="white"/>
+</clipPath>
+</defs>
+</svg>
